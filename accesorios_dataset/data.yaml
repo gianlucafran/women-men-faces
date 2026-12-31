@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['Bracelet', 'Cap', 'Glasses', 'Hat', 'Headband', 'Necklace', 'Scarf', 'Watch', 'earring', 'rings', 'sunglasses', 'tiara']
+
+roboflow:
+  workspace: rizqi-oleec
+  project: accessories-detection-nxdh1
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/rizqi-oleec/accessories-detection-nxdh1/dataset/1
